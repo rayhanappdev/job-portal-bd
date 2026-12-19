@@ -1,0 +1,6 @@
+{
+  "name": "chakribd-frontend",
+  "private": true,
+  "type": "module",
+  "description": "ChakriBD vanilla JS SPA frontend (ES modules, no build step)"
+}
